@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/banner-dark.svg">
-    <img alt="File Converter Pro: convert anything, and nothing leaves your machine." src=".github/readme/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dequaviousthe7th/file-converter-pro/main/.github/readme/banner-dark.png">
+    <img alt="File Converter Pro: convert anything, and nothing leaves your machine." src="https://raw.githubusercontent.com/dequaviousthe7th/file-converter-pro/main/.github/readme/banner-light.png" width="100%">
   </picture>
 </p>
 
@@ -18,8 +18,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/divider-dark.svg">
-    <img alt="" src=".github/readme/divider-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dequaviousthe7th/file-converter-pro/main/.github/readme/divider-dark.png">
+    <img alt="" src="https://raw.githubusercontent.com/dequaviousthe7th/file-converter-pro/main/.github/readme/divider-light.png" width="100%">
   </picture>
 </p>
 
